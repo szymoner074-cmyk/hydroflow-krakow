@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Obszar dojazdu — HydroFlow Kraków (strona demonstracyjna)</title>
+  <meta name="description" content="Interaktywny schemat obszaru dojazdu fikcyjnego pogotowia HydroFlow Kraków: dzielnice Krakowa i okolice.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#030b1c">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M20 3C20 3 7 18 7 25a13 13 0 0 0 26 0C33 18 20 3 20 3Z' fill='%2314f1e1'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Przejdź do treści</a>
+  <p class="demo-strip"><span class="demo-badge">DEMO</span>Fikcyjna firma i numer testowy — strona demonstracyjna</p>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="HydroFlow Kraków — strona główna">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3C20 3 7 18 7 25a13 13 0 0 0 26 0C33 18 20 3 20 3Z" fill="currentColor"/><path d="M13.5 26.5c1.5 2.6 4 4 7 4" fill="none" stroke="#030b1c" stroke-width="2.6" stroke-linecap="round"/></svg>
+        <span class="brand-text">HydroFlow<small>Kraków</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">
+        <span class="nav-toggle-bars" aria-hidden="true"></span><span class="visually-hidden">Menu</span>
+      </button>
+      <nav class="nav" id="menu" aria-label="Menu główne">
+        <ul>
+          <li><a href="index.html">Strona główna</a></li>
+          <li><a href="uslugi.html">Usługi</a></li>
+          <li><a href="obszar.html" aria-current="page">Obszar dojazdu</a></li>
+          <li><a href="o-firmie.html">O firmie</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+      <button class="btn btn-ghost btn-sm header-call" type="button" data-call aria-label="Zadzwoń: 000 000 101, numer testowy">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1L6.6 10.8Z"/></svg>
+        <span class="header-call-num">000 000 101</span>
+        <span class="demo-badge">DEMO</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="wrap">
+        <p class="breadcrumbs"><a href="index.html">Strona główna</a> / Obszar dojazdu</p>
+        <p class="kicker">Obszar dojazdu</p>
+        <h1 id="page-title">Kraków <span class="accent">i okolice</span></h1>
+        <p class="lead">Wybierz dzielnicę lub miejscowość z listy, a jej punkt podświetli się na schemacie. Możesz też kliknąć punkt bezpośrednio na grafice.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:2.5rem" aria-label="Schemat i lista dzielnic">
+      <div class="wrap map-layout">
+        <figure class="map-figure reveal" data-map>
+          <svg viewBox="0 0 800 560" role="img" aria-labelledby="map-title map-desc">
+            <title id="map-title">Schemat obszaru dojazdu</title>
+            <desc id="map-desc">Uproszczony, poglądowy schemat Krakowa z Wisłą i punktami dzielnic oraz okolicznych miejscowości. Ta sama lista punktów jest dostępna obok jako przyciski.</desc>
+            <circle class="m-ring" cx="400" cy="290" r="110"/>
+            <circle class="m-ring" cx="400" cy="290" r="210"/>
+            <circle class="m-ring" cx="400" cy="290" r="320"/>
+            <path class="m-boundary" d="M150 230C170 150 270 120 360 130S470 110 560 140S700 150 730 230S720 340 690 370S600 470 520 470S440 520 400 500S300 450 250 420S140 330 150 230Z"/>
+            <path class="m-river-glow" d="M-10 402C90 396 150 380 210 360S290 320 330 318S400 318 430 316S470 322 500 330S600 335 650 342S740 375 810 392"/>
+            <path class="m-river" d="M-10 402C90 396 150 380 210 360S290 320 330 318S400 318 430 316S470 322 500 330S600 335 650 342S740 375 810 392"/>
+            <text class="m-river-label" x="34" y="382">Wisła</text>
+            <text class="m-city-label" x="560" y="128">GRANICA KRAKOWA</text>
+            <g class="m-compass" transform="translate(752 54)">
+              <circle r="22" fill="none" stroke="rgba(20,241,225,.35)"/>
+              <path d="M0 -16L6 4H-6Z" fill="#14f1e1"/>
+              <text y="-28">N</text>
+            </g>
+            <g class="m-legend" transform="translate(26 500)">
+              <circle cx="8" cy="0" r="7" fill="#061430" stroke="#14f1e1" stroke-width="3"/>
+              <text x="24" y="5">dzielnica Krakowa</text>
+              <circle cx="186" cy="0" r="7" fill="#061430" stroke="#9ec5ff" stroke-width="3" stroke-dasharray="3 3"/>
+              <text x="202" y="5">okolice</text>
+              <text x="0" y="34" opacity=".75">Schemat poglądowy — nie zachowuje skali.</text>
+            </g>
+            <g data-points></g>
+            <g class="m-label" data-label style="opacity:0">
+              <rect rx="12" height="40"/>
+              <text></text>
+            </g>
+          </svg>
+          <figcaption><strong>Schemat obszaru dojazdu</strong><span>Grafika poglądowa, bez zachowania skali</span></figcaption>
+        </figure>
+
+        <div class="map-panel">
+          <div class="map-info reveal" aria-live="polite">
+            <p class="kicker">Wybrany punkt</p>
+            <p class="map-info-name" data-info-name>Stare Miasto</p>
+            <p class="map-info-type" data-info-type>Dzielnica Krakowa</p>
+            <a class="btn btn-primary btn-sm" href="kontakt.html#formularz">Zgłoś awarię z tego obszaru</a>
+          </div>
+
+          <div class="district-group reveal" data-delay="1">
+            <h2 id="list-krakow">Dzielnice Krakowa</h2>
+            <ul class="district-list" aria-labelledby="list-krakow">
+              <li><button class="district" type="button" aria-pressed="false" data-district="stare-miasto" data-x="400" data-y="280" data-initial>Stare Miasto</button></li>
+              <li><button class="district" type="button" aria-pressed="false" data-district="grzegorzki" data-x="452" data-y="282">Grzegórzki</button></li>
+              <li><button class="district" type="button" aria-pressed="false" data-district="pradnik-czerwony" data-x="452" data-y="210">Prądnik Czerwony</button></li>
+              <li><button class="district" type="button" aria-pressed="false" data-district="pradnik-bialy" data-x="392" data-y="185">Prądnik Biały</button></li>
+              <li><button class="district" type="button" aria-pressed="false" data-district="krowodrza" data-x="350" data-y="240">Krowodrza</button></li>
+              <li><button class="district" type="button" aria-pressed="false" data-district="bronowice" data-x="290" data-y="226">Bronowice</button></li>
+              <li><button class="district" type="button" aria-pressed="false" data-district="zwierzyniec" data-x="298" data-y="292">Zwierzyniec</button></li>
+              <li><button class="district" type="button" aria-pressed="false" data-district="debniki" data-x="335" data-y="358">Dębniki</button></li>
+              <li><button class="district" type="button" aria-pressed="false" data-district="lagiewniki" data-x="392" data-y="398">Łagiewniki-Borek Fałęcki</button></li>
+              <li><button class="district" type="button" aria-pressed="false" data-district="swoszowice" data-x="410" data-y="462">Swoszowice</button></li>
+              <li><button class="district" type="button" aria-pressed="false" data-district="podgorze-duchackie" data-x="458" data-y="420">Podgórze Duchackie</button></li>
+              <li><button class="district" type="button" aria-pressed="false" data-district="biezanow-prokocim" data-x="528" data-y="420">Bieżanów-Prokocim</button></li>
+              <li><button class="district" type="button" aria-pressed="false" data-district="podgorze" data-x="458" data-y="350">Podgórze</button></li>
+              <li><button class="district" type="button" aria-pressed="false" data-district="czyzyny" data-x="532" data-y="276">Czyżyny</button></li>
+              <li><button class="district" type="button" aria-pressed="false" data-district="mistrzejowice" data-x="525" data-y="205">Mistrzejowice</button></li>
+              <li><button class="district" type="button" aria-pressed="false" data-district="bienczyce" data-x="582" data-y="232">Bieńczyce</button></li>
+              <li><button class="district" type="button" aria-pressed="false" data-district="wzgorza-krzeslawickie" data-x="646" data-y="200">Wzgórza Krzesławickie</button></li>
+              <li><button class="district" type="button" aria-pressed="false" data-district="nowa-huta" data-x="656" data-y="292">Nowa Huta</button></li>
+            </ul>
+          </div>
+
+          <div class="district-group reveal" data-delay="2">
+            <h2 id="list-okolice">Okolice</h2>
+            <ul class="district-list" aria-labelledby="list-okolice">
+              <li><button class="district" type="button" aria-pressed="false" data-district="zielonki" data-type="okolice" data-x="378" data-y="82">Zielonki</button></li>
+              <li><button class="district" type="button" aria-pressed="false" data-district="michalowice" data-x="478" data-y="58" data-type="okolice">Michałowice</button></li>
+              <li><button class="district" type="button" aria-pressed="false" data-district="kocmyrzow" data-x="700" data-y="112" data-type="okolice">Kocmyrzów-Luborzyca</button></li>
+              <li><button class="district" type="button" aria-pressed="false" data-district="zabierzow" data-x="96" data-y="196" data-type="okolice">Zabierzów</button></li>
+              <li><button class="district" type="button" aria-pressed="false" data-district="liszki" data-x="112" data-y="330" data-type="okolice">Liszki</button></li>
+              <li><button class="district" type="button" aria-pressed="false" data-district="skawina" data-x="222" data-y="470" data-type="okolice">Skawina</button></li>
+              <li><button class="district" type="button" aria-pressed="false" data-district="wieliczka" data-x="566" data-y="508" data-type="okolice">Wieliczka</button></li>
+              <li><button class="district" type="button" aria-pressed="false" data-district="niepolomice" data-x="748" data-y="420" data-type="okolice">Niepołomice</button></li>
+            </ul>
+          </div>
+
+          <p class="map-note reveal">Nie ma Twojej miejscowości na liście? Wpisz dokładny adres w zgłoszeniu — sprawdzimy możliwość dojazdu.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <a class="brand" href="index.html" aria-label="HydroFlow Kraków — strona główna">
+          <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3C20 3 7 18 7 25a13 13 0 0 0 26 0C33 18 20 3 20 3Z" fill="currentColor"/><path d="M13.5 26.5c1.5 2.6 4 4 7 4" fill="none" stroke="#030b1c" stroke-width="2.6" stroke-linecap="round"/></svg>
+          <span class="brand-text">HydroFlow<small>Kraków</small></span>
+        </a>
+        <p style="margin-top:1.2rem">HydroFlow Kraków to fikcyjne pogotowie hydrauliczne stworzone na potrzeby strony demonstracyjnej. Właściciel, Michał Wodnicki, jest postacią fikcyjną.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Menu w stopce">
+        <h2 class="footer-title">Strony</h2>
+        <ul>
+          <li><a href="index.html">Strona główna</a></li>
+          <li><a href="uslugi.html">Usługi</a></li>
+          <li><a href="obszar.html">Obszar dojazdu</a></li>
+          <li><a href="o-firmie.html">O firmie</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2 class="footer-title">Kontakt (demo)</h2>
+        <p>Tel. <button class="link-call" type="button" data-call>000 000 101</button> <span class="demo-badge">DEMO</span><br>kontakt@hydroflow.example</p>
+        <p>Numer i adres e-mail są testowe — nie należą do żadnej firmy.</p>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>© <span data-year>2026</span> HydroFlow Kraków · strona demonstracyjna, dane fikcyjne.</p>
+      <button class="motion-toggle" type="button" data-motion-toggle aria-pressed="false">Ogranicz animacje</button>
+    </div>
+  </footer>
+
+  <div class="action-bar" role="region" aria-label="Szybkie akcje">
+    <button class="btn btn-ghost" type="button" data-call>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1L6.6 10.8Z"/></svg>
+      Zadzwoń <span class="demo-badge">DEMO</span>
+    </button>
+    <a class="btn btn-primary" href="kontakt.html#formularz">Zgłoś awarię</a>
+  </div>
+
+  <div class="toast" role="status" aria-live="polite" data-toast></div>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
